@@ -1,4 +1,4 @@
-ARG BASE_IMAGE=hmctsprod.azurecr.io/base/node:20-alpine
+ARG BASE_IMAGE=hmctsprod.azurecr.io/base/node:22-alpine
 FROM ${BASE_IMAGE} AS base
 
 USER root
