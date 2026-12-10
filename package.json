@@ -50,7 +50,7 @@
     "express-nunjucks": "^3.0.0",
     "express-session": "^1.17.3",
     "follow-redirects": "^1.15.6",
-    "glob": "^13.0.6",
+    "glob": "^14.0.0",
     "govuk-frontend": "4.9.0",
     "helmet": "^8.0.0",
     "ioredis": "^6.0.0",
