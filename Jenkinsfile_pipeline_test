@@ -17,7 +17,7 @@ properties([
   ])
 ])
 
-library "Infrastructure@DTSPO-34796/recover-from-agent-disconnect"
+library "Infrastructure@DTSPO-34796/improve-build-recovery"
 
 def type = "nodejs"
 
