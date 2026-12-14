@@ -1,6 +1,5 @@
 version: 1.0-preview-1
 steps:
-
   - id: pull-base-image-amd64
     cmd: docker pull --platform linux/amd64 {{REGISTRY_NAME}}.azurecr.io/base/node:22-alpine && docker tag {{REGISTRY_NAME}}.azurecr.io/base/node:22-alpine base-node-amd64:local
     retries: 10
