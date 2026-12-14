@@ -4,7 +4,6 @@ steps:
     cmd: docker pull --platform linux/amd64 {{REGISTRY_NAME}}.azurecr.io/base/node:22-alpine && docker tag {{REGISTRY_NAME}}.azurecr.io/base/node:22-alpine base-node-amd64:local
     retries: 10
     retryDelay: 5
-    when: ['setup-qemu']
 
   - id: pull-base-amd64
     cmd: docker pull {{.Run.Registry}}/toffee/frontend/base:amd64 || true
